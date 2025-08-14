@@ -8,7 +8,7 @@ export const apiSlice = createApi({
       query: () => `/videos`,
     }),
     getVideo: build.query({
-      query: (videoId) => `/video/${videoId}`,
+      query: (videoId) => `/videos/${videoId}`,
     }),
   }),
 });
